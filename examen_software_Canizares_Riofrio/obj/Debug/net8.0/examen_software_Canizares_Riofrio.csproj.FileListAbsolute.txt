@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\bin\Debug\net8.0\examen_software_Canizares_Riofrio.exe
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\bin\Debug\net8.0\examen_software_Canizares_Riofrio.deps.json
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\bin\Debug\net8.0\examen_software_Canizares_Riofrio.runtimeconfig.json
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\bin\Debug\net8.0\examen_software_Canizares_Riofrio.dll
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\bin\Debug\net8.0\examen_software_Canizares_Riofrio.pdb
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.AssemblyInfo.cs
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.dll
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\refint\examen_software_Canizares_Riofrio.dll
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.pdb
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\examen_software_Canizares_Riofrio.genruntimeconfig.cache
+C:\Users\USER\source\repos\examen_software_Canizares_Riofrio\examen_software_Canizares_Riofrio\obj\Debug\net8.0\ref\examen_software_Canizares_Riofrio.dll

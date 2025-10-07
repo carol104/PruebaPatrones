@@ -7,15 +7,14 @@ using System.Threading.Tasks;
 
 namespace examen_software_Canizares_Riofrio.Classes.RC_Notifiers
 {
-    
     // Principio 1 Single Responsibility:
     // Cada clase solo envía notificaciones por un canal específico.
-    // En este caso por correo electrónico.
-    internal class RC_EmailNotifier : RC_INotifier
+    // En este caso por SMS.
+    public class RC_SMSNotifier : RC_INotifier
     {
         public void SendNotification(string message)
         {
-            Console.WriteLine($"[Correo] Enviando notificación: {message}");
+            Console.WriteLine($"Enviando notificación por SMS: {message}");
         }
     }
 }

@@ -14,7 +14,7 @@ namespace examen_software_Canizares_Riofrio.Classes.RC_Notifiers
     {
         public void SendNotification(string message)
         {
-            Console.WriteLine($"[WhatsApp] Enviando notificación: {message}");
+            Console.WriteLine($"Enviando notificación a WhatsApp: {message}");
         }
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("examen_software_Canizares_Riofrio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ab6d93a140fe1f5ef5d153360f09c4205a49e09")]
 [assembly: System.Reflection.AssemblyProductAttribute("examen_software_Canizares_Riofrio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("examen_software_Canizares_Riofrio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using examen_software_Canizares_Riofrio.Interfaces;
 
 namespace examen_software_Canizares_Riofrio.Classes
 {
-    public class RC_CashPayment
+    public class RC_CashPayment : RC_IPaymentProcessor
     {
         // Principio 1 Single Responsibility:
         // Cada clase tiene una sola responsabilidad, que es procesar un tipo de pago específico
